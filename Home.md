@@ -1,5 +1,19 @@
 # 프로젝트 관리
 
+## 👨‍👨‍👧‍👧 Members
+
+- #### 정승훈 [shoon2430](https://github.com/shoon2430)
+
+- #### 박민재 [parkmm14](https://github.com/parkmm14)
+
+- #### 이명호 [2myungho](https://github.com/2myungho)
+
+- #### 이은송 [eunsongsong](https://github.com/eunsongsong)
+
+## 프로젝트 정리
+
+
+## 프로젝트 협업 툴
 #### [📕 JIRA 애자일 보드](https://team-1602492573889.atlassian.net/secure/RapidBoard.jspa?rapidView=3&projectKey=JL2P)
 
 #### [📋 Miro보드](https://miro.com/app/board/o9J_khC4-Vw=/)
