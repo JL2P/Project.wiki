@@ -1,4 +1,4 @@
-# PLANIT PROJECT
+# PLANIT Wiki
 
 ## 👨‍👨‍👧‍👧 Members
 
