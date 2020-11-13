@@ -13,12 +13,11 @@
 
 
 ## 프로젝트 관리
-* [About The Project](https://github.com/JL2P/Project/wiki/About-The-Project)
+#### [📋 About The Project](https://github.com/JL2P/Project/wiki/About-The-Project)
 
 #### [📕 JIRA 애자일 보드](https://team-1602492573889.atlassian.net/secure/RapidBoard.jspa?rapidView=3&projectKey=JL2P)
 
-#### [📋 Miro보드](https://miro.com/app/board/o9J_khC4-Vw=/)
-
+#### [📕 JIRA WBS Gantt-Chart](https://team-1602492573889.atlassian.net/plugins/servlet/ac/jp.ricksoft.plugins.wbsgantt-for-jira/main?ac.filter=GANTT_27505)
 
 
 ## 일일 작업 내용
